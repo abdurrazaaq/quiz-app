@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(7, 7, 88);
+}
+.app{
+   background-color: aliceblue;
+    padding: 30px;
+    width: 500px;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px;
+    margin: 150px auto;
+}
+.app h1{
+    color: rgb(21, 21, 129);
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.app h2{
+    margin-top: 25px;
+     color: rgb(21, 21, 129);
+    font-size: 20px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ .btn{
+    width: 420px;
+    padding: 10px;
+    margin: 15px;
+    display: list-item;
+    text-align: left;
+    outline: none;
+}
+    .btn:hover:not([disabled]){
+    background-color: rgba(128, 128, 128, 0.365);
+    color: #fff;
+}
+.btn:disabled{
+    cursor: no-drop;
+}
+.btn:hover{
+    background-color: gray;
+}
+#next-btn{
+    width: 40px;
+    padding: 5px;
+    margin: 10px;
+    padding-right: 70px;
+    display: list-item;
+    text-align: left;
+    border: none;
+    outline: none;
+    display: none;
+    cursor: pointer;
+}
+
+.correct{
+    background-color: #9aeabc;
+}
+.incorrect{
+    background-color: #ff9393;
+}
+ 
